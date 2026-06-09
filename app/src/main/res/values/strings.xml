@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DemoApp2026</string>
+    <string name="login_username_hint">Usuario</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button_text">Iniciar Sesión</string>
+    <string name="login_forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="app_logo_description">Logo de la aplicación</string>
+    <string name="forgot_password_instructions">Ingresa tu usuario y te enviaremos un correo electrónico para restablecer tu contraseña.</string>
+    <string name="common_send">Enviar</string>
+    <string name="common_cancel">Cancelar</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
